@@ -1,0 +1,116 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+h1, h5, p {
+  text-align: center;
+}
+.athlete-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.athlete-item {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.athlete-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.athlete-image-wrapper {
+  position: relative;
+}
+
+.img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 11;
+  object-fit: cover;
+  object-position: top;
+}
+
+
+.athlete-rank {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: white;
+  color: #1b5e20;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.athlete-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+}
+
+.athlete-body h2 {
+  font-size: 20px;
+  color: #1b5e20;
+}
+
+.athlete-titles {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.athlete-titles span {
+  display: inline-block;
+  color: #1b5e20;
+  font-size: 15px;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-right: 8px;
+}
+
+.athlete-body h5 {
+  width: 100%;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #757575;
+  margin-top: 4px;
+  padding-top: 8px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.athlete-description {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #444;
+}
+
+.col-xs-12{
+  grid-column: auto / span 12;
+}
+
+
+@media (width >= 640px) {
+  .col-sm-6 {
+    grid-column: auto / span 6;
+  }
+}
+@media (width >=1200px) {
+  .col-lg-3 {
+    grid-column: auto / span 3;
+  }
+}
